@@ -1,0 +1,6 @@
+{
+  "name": "Bluebird Windows & Maintenance",
+  "description": "Professional window cleaning and exterior property maintenance across Perth, Western Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
