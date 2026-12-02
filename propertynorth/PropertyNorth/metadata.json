@@ -1,0 +1,6 @@
+{
+  "name": "PropertyNorth",
+  "description": "Canadian real estate search platform connecting Residential Rentals, Homes for Sale, Commercial Real Estate, and Canadian address-based property lookup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
