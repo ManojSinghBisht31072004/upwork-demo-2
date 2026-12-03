@@ -13,6 +13,7 @@ const PRIMARY_NAV = [
   { label: 'Seasonal', to: '/seasonal' },
   { label: 'About', to: '/about' },
   { label: 'Contact', to: '/contact' },
+  { label : 'Admin', to: '/admin' }
 ];
 
 const MOBILE_EXTRA_NAV = [
