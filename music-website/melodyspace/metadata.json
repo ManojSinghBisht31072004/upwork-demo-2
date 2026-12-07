@@ -1,0 +1,6 @@
+{
+  "name": "MelodySpace",
+  "description": "Learn Music. Find Your Rhythm. A premium online music education platform connecting students with professional music instructors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
