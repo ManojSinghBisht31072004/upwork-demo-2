@@ -1,0 +1,8 @@
+{
+  "name": "ONCHAIN PULSE",
+  "description": "Crypto analytics, multi-chain token screener, and market intelligence terminal prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f3f6fb;
+    --bg-sidebar: #ffffff;
+    --bg-topbar: rgba(255, 255, 255, 0.94);
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f5f9;
+    --bg-hover: #e8eef7;
+    --bg-active-nav: #eff6ff;
+    --border-hairline: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --border-active-nav: #bfdbfe;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --accent-blue: #2563eb;
+    --accent-cyan: #0891b2;
+    --positive: #059669;
+    --negative: #dc2626;
+  }
+
+  .dark {
+    --bg-canvas: #060b17;
+    --bg-sidebar: #080e1e;
+    --bg-topbar: rgba(8, 14, 30, 0.95);
+    --bg-surface: #0d1528;
+    --bg-subtle: #091022;
+    --bg-hover: #111e3a;
+    --bg-active-nav: #102042;
+    --border-hairline: #17233d;
+    --border-strong: #253b66;
+    --border-active-nav: rgba(36, 71, 143, 0.7);
+    --text-primary: #edf2fb;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --accent-blue: #2563eb;
+    --accent-cyan: #22d3ee;
+    --positive: #10b981;
+    --negative: #ef4444;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
