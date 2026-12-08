@@ -10,6 +10,9 @@ export const APP_CONFIG = {
   apiMode: (import.meta.env.VITE_API_MODE || 'mock') as 'mock' | 'live',
   apiBaseUrl: import.meta.env.VITE_API_BASE_URL || '',
   storagePrefix: 'tmf_bakery_v1',
+  // Google Sheets (Apps Script web app) — set these in the .env file
+  sheetsUrl: (import.meta.env.VITE_SHEETS_URL || '') as string,
+  sheetsToken: (import.meta.env.VITE_SHEETS_TOKEN || '') as string,
 };
 
 export const AVAILABLE_PRODUCT_IMAGES = [

@@ -27,6 +27,7 @@ import type {
   Testimonial,
 } from '@/types/bakery';
 import { generateId, getEventStatus, getRemainingStock, slugify } from '@/utils/format';
+import { sendToSheets } from '@/services/sheetsSync';
 
 /**
  * Integration Architecture Layer
@@ -167,7 +168,11 @@ export const publicApi = {
       });
       const body = await res.json();
       if (!res.ok) throw new Error(body?.error || 'Order submission failed.');
-      return body as SubmitOrderResponse;
+      const liveResult = body as SubmitOrderResponse;
+      if (!liveResult.duplicatePrevented) {
+        await sendToSheets({ type: 'order', data: liveResult.order });
+      }
+      return liveResult;
     }
 
     await simulateLatency(260);
@@ -305,6 +310,9 @@ export const publicApi = {
     db.orders.unshift(newOrder);
     writeDb(db);
 
+    // Save the order to the Google Sheet (queued for retry if it fails).
+    await sendToSheets({ type: 'order', data: newOrder });
+
     return { order: newOrder, duplicatePrevented: false };
   },
 
@@ -340,6 +348,7 @@ export const publicApi = {
     };
     db.contactMessages.unshift(entry);
     writeDb(db);
+    await sendToSheets({ type: 'contact', data: entry });
     return entry;
   },
 
@@ -355,6 +364,10 @@ export const publicApi = {
     }
     db.newsletterEmails.push(cleaned);
     writeDb(db);
+    await sendToSheets({
+      type: 'newsletter',
+      data: { email: cleaned, source: typeof window !== 'undefined' ? window.location.pathname : '' },
+    });
     return { alreadySubscribed: false };
   },
 };
