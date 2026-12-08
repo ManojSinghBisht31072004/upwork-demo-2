@@ -1,0 +1,95 @@
+import { FacultyMember } from '@/src/types';
+
+export const FACULTY: FacultyMember[] = [
+  {
+    id: 'arvind-mehta',
+    name: 'Dr. Arvind Mehta',
+    initials: 'AM',
+    role: 'Dean of Physical Sciences & JEE Lead',
+    department: 'STEM & Indian Exams',
+    specialisation: 'JEE Main & Advanced Physics · Electrodynamics & Mechanics',
+    experienceYears: 18,
+    credentials: 'Ph.D. Physics, IIT Madras · Former Senior Research Fellow',
+    biography:
+      'With 18 years of academic mentoring, Dr. Mehta leads the JEE Physics curriculum at Eduvant Academy. His seminar approach replaces formula memorisation with visual derivations and structured error analysis.',
+    featuredOnHome: true,
+  },
+  {
+    id: 'kavita-nair',
+    name: 'Prof. Kavita Nair',
+    initials: 'KN',
+    role: 'Chair of Biological Sciences & NEET Head',
+    department: 'STEM & Indian Exams',
+    specialisation: 'NEET UG Biology · Human Physiology & Molecular Genetics',
+    experienceYears: 15,
+    credentials: 'M.Sc. Biotechnology, AIIMS New Delhi · Gold Medallist',
+    biography:
+      'Prof. Nair has authored structured NCERT mastery workbooks and mentors NEET UG cohorts on high-precision statement analysis, physiological diagrams, and calm OMR execution.',
+    featuredOnHome: true,
+  },
+  {
+    id: 'rohan-bhatia',
+    name: 'Rohan Bhatia',
+    initials: 'RB',
+    role: 'Head of Quantitative Aptitude & CUET',
+    department: 'STEM & Indian Exams',
+    specialisation: 'CUET Domain & General Test · IPMAT & BITSAT Mathematics',
+    experienceYears: 12,
+    credentials: 'B.Tech, BITS Pilani · MBA, IIM Kozhikode',
+    biography:
+      'Specialising in timed quantitative agility and logical reasoning, Rohan designs Eduvant’s adaptive sectional drills for CUET, IPMAT, and BITSAT candidates.',
+    featuredOnHome: false,
+  },
+  {
+    id: 'elena-brooks',
+    name: 'Elena Brooks',
+    initials: 'EB',
+    role: 'Director of International Testing (SAT & ACT)',
+    department: 'International & Verbal',
+    specialisation: 'Digital SAT Reading, Writing & Adaptive Math Strategy',
+    experienceYears: 14,
+    credentials: 'M.A. Applied Linguistics, University of Edinburgh',
+    biography:
+      'Elena brings 14 years of international curriculum experience across IB, A-Levels, and US College Board exams, guiding students through adaptive SAT reasoning and Desmos workflows.',
+    featuredOnHome: true,
+  },
+  {
+    id: 'meera-deshmukh',
+    name: 'Meera Deshmukh',
+    initials: 'MD',
+    role: 'Lead English Proficiency Trainer (IELTS & TOEFL)',
+    department: 'International & Verbal',
+    specialisation: 'IELTS Academic Writing · Spoken Fluency & Discourse Cohesion',
+    experienceYears: 11,
+    credentials: 'CELTA (Cambridge) · M.A. English Literature, Delhi University',
+    biography:
+      'Meera oversees Eduvant’s 1:1 Speaking Labs and Writing clinics, helping international applicants move beyond generic templates to clear, band-8 academic prose.',
+    featuredOnHome: true,
+  },
+  {
+    id: 'vikram-kapoor',
+    name: 'Vikram Kapoor',
+    initials: 'VK',
+    role: 'Principal Global Admissions Strategist',
+    department: 'Admissions Counselling',
+    specialisation: 'USA, UK & Canadian University Applications · Statement of Purpose',
+    experienceYears: 16,
+    credentials: 'M.S., University of Michigan · NACAC Member',
+    biography:
+      'Vikram advises undergraduate and graduate applicants on university shortlisting, authentic essay storytelling, scholarship positioning, and post-offer visa readiness.',
+    featuredOnHome: false,
+  },
+  {
+    id: 'ananya-sen',
+    name: 'Ananya Sen',
+    initials: 'AS',
+    role: 'Senior Academic & Career Counsellor',
+    department: 'Admissions Counselling',
+    specialisation: 'Stream Advisory · Australian & UK Pathways · Profile Building',
+    experienceYears: 10,
+    credentials: 'M.Ed. Educational Guidance, King’s College London',
+    biography:
+      'Ananya works closely with high-school students and parents to design multi-year academic blueprints balancing Indian board schedules with global university milestones.',
+    featuredOnHome: false,
+  },
+];

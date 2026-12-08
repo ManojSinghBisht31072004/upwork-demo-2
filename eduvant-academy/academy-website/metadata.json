@@ -1,0 +1,6 @@
+{
+  "name": "Eduvant Academy",
+  "description": "Your Ambition. Our Guidance. Your Future. Academic coaching for JEE, NEET, CUET, SAT, IELTS, and international university admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
