@@ -20,7 +20,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   }, [pathname, hash]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#111827]">
+    <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#111827] overflow-x-hidden">
       <Header onOpenSearch={() => setSearchOpen(true)} />
       <main className="flex-1">{children}</main>
       <Footer />

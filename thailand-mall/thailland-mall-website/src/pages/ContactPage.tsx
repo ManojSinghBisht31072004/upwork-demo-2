@@ -48,23 +48,23 @@ export function ContactPage() {
   return (
     <div id="visit">
       {/* Golden-hour Chiang Mai Temple Hero */}
-      <section className="relative bg-[#0F213E] text-white overflow-hidden">
+      <section className="relative bg-stone-900 text-white overflow-hidden">
         <div className="absolute inset-0">
           <SafeImage
             src="/img/contact-doi-suthep-temple.jpg"
             alt={isTh ? 'วัดพระธาตุดอยสุเทพ เชียงใหม่ ยามเย็น' : 'Golden-hour temple architecture in Chiang Mai'}
             loading="eager"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover saturate-[1.32] brightness-[1.06]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A182E]/90 via-[#0F213E]/68 to-[#0F213E]/25" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/62 via-black/26 to-transparent" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-24">
           <div className="max-w-2xl space-y-3">
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight">
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
               {isTh ? 'ติดต่อเรา' : 'Contact Us'}
             </h1>
-            <p className="text-base sm:text-lg text-stone-100 leading-relaxed">
+            <p className="text-sm sm:text-lg text-white/95 leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]">
               {isTh ? 'เรายินดีรับฟังและให้ข้อมูลทุกคำถามของคุณ' : "We'd love to hear from you"}
             </p>
           </div>

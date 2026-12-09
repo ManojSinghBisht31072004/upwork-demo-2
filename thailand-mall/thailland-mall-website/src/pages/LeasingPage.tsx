@@ -33,23 +33,23 @@ export function LeasingPage() {
   return (
     <div>
       {/* Leasing Hero Banner */}
-      <section className="relative bg-[#0F213E] text-white overflow-hidden">
+      <section className="relative bg-stone-900 text-white overflow-hidden">
         <div className="absolute inset-0">
           <SafeImage
             src="/img/mall-atrium-interior.jpg"
             alt={isTh ? 'บรรยากาศศูนย์การค้ารวมโชค' : 'Ruamchok Mall and Market lifestyle concourse'}
             loading="eager"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover saturate-[1.32] brightness-[1.07]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A182E]/92 via-[#0F213E]/75 to-[#0F213E]/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/62 via-black/26 to-transparent" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-24">
           <div className="max-w-2xl space-y-3">
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold leading-tight">
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
               {isTh ? 'โอกาสการเช่าพื้นที่ธุรกิจ' : 'Leasing Opportunities'}
             </h1>
-            <p className="text-base sm:text-lg text-stone-100 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-lg text-white/95 leading-relaxed max-w-xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]">
               {isTh
                 ? 'ร่วมเป็นส่วนหนึ่งของรวมโชคมอลล์ และตลาดรวมโชค เชียงใหม่'
                 : 'Be part of Ruamchok Mall & Market'}

@@ -63,45 +63,52 @@ export function MallPage() {
   return (
     <div>
       {/* Mall Hero */}
-      <section className="relative bg-[#0F213E] text-white overflow-hidden">
+      <section className="relative bg-stone-900 text-white overflow-hidden">
         <div className="absolute inset-0">
           <SafeImage
             src="/img/mall-atrium-interior.jpg"
             alt={pickText(brand.name, language)}
             loading="eager"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center saturate-[1.35] brightness-[1.08] contrast-[1.04]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A182E]/95 via-[#0F213E]/78 to-[#0F213E]/30" />
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-black/58 via-black/20 to-transparent"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent"
+            aria-hidden="true"
+          />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
-          <div className="max-w-2xl space-y-5">
-            <div className="inline-flex items-center gap-3">
-              <img src="/img/logo-mall.svg" alt="Ruamchok Mall" className="h-10 bg-white px-3 py-1 rounded-lg" />
-              <span className="text-xs font-semibold text-[#F3E5AB]">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-24">
+          <div className="max-w-2xl space-y-4 sm:space-y-5">
+            <div className="flex flex-wrap items-center gap-3">
+              <img src="/img/logo-mall.svg" alt="Ruamchok Mall" className="h-9 sm:h-10 bg-white px-3 py-1 rounded-lg" />
+              <span className="text-xs font-semibold text-[#F3E5AB] drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]">
                 {pickText(brand.hours, language)}
               </span>
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight">
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
               {pickText(brand.name, language)}
             </h1>
-            <p className="text-lg text-[#F3E5AB] font-medium">
+            <p className="text-base sm:text-lg text-[#F3E5AB] font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.55)]">
               {pickText(brand.tagline, language)}
             </p>
-            <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-base text-white/95 leading-relaxed max-w-xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]">
               {pickText(brand.summary, language)}
             </p>
-            <div className="pt-2 flex flex-wrap gap-3">
+            <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap gap-3">
               <Link
                 to="/stores?brand=mall"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#D4A037] hover:bg-[#C39028] text-[#0F213E] text-sm font-semibold transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#D4A037] hover:bg-[#C39028] text-[#0F213E] text-sm font-semibold transition-colors"
               >
                 <span>{isTh ? 'ดูร้านค้าในรวมโชคมอลล์' : 'Browse Mall Stores'}</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 to="/market"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-white/35 bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-white/50 bg-black/25 hover:bg-black/40 backdrop-blur-sm text-white text-sm font-semibold transition-colors"
               >
                 <span>{isTh ? 'สลับไปตลาดรวมโชค' : 'Switch to Ruamchok Market'}</span>
               </Link>
@@ -165,10 +172,10 @@ export function MallPage() {
       </section>
 
       {/* Curated Mall Stores */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="flex items-end justify-between gap-4 mb-8">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
           <div>
-            <h2 className="font-display text-3xl font-semibold text-[#0F213E]">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#0F213E]">
               {isTh ? 'ร้านค้าและคาเฟ่ในรวมโชคมอลล์' : 'Curated Mall Boutiques & Dining'}
             </h2>
             <p className="text-sm text-stone-600 mt-1">{t('stores.demoNotice')}</p>

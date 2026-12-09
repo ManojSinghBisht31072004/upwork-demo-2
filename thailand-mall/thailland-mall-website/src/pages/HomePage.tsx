@@ -25,7 +25,7 @@ import { PromotionItem, StoreCategory } from '@/types/cms';
 import { pickText } from '@/utils/localization';
 
 export function HomePage() {
-  const { cms, language, activeBrand, setActiveBrand, recordEnquiry, t } = useApp();
+  const { cms, language, activeBrand, recordEnquiry, t } = useApp();
   const isTh = language === 'th';
 
   useDocumentTitle(
@@ -93,17 +93,21 @@ export function HomePage() {
 
   return (
     <div>
-      {/* 1. Hero Section (Aligned to Mockup) */}
-      <section className="relative bg-[#0B1930] text-white overflow-hidden">
+      {/* 1. Hero Section */}
+      <section className="relative bg-stone-900 text-white overflow-hidden">
         <div className="absolute inset-0">
           <SafeImage
             src="/img/hero-ruamchok-mall.jpg"
             alt={isTh ? 'รวมโชคมอลล์และตลาดรวมโชค เชียงใหม่ ยามเย็น' : 'Ruamchok Mall & Market Chiang Mai'}
             loading="eager"
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover object-center saturate-[1.35] brightness-[1.08] contrast-[1.04]"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-r from-[#09162C]/96 via-[#0F213E]/82 to-[#0F213E]/20"
+            className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent"
             aria-hidden="true"
           />
           {/* Subtle golden decorative flourish matching mockup left curve */}
@@ -126,29 +130,29 @@ export function HomePage() {
           </svg>
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-24 pb-24 sm:pb-28">
-          <div className="max-w-xl space-y-5">
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-[58px] font-semibold tracking-tight leading-[1.1] text-white">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 sm:pt-20 sm:pb-24">
+          <div className="max-w-xl space-y-4 sm:space-y-5">
+            <h1 className="font-display text-3xl sm:text-5xl lg:text-[58px] font-semibold tracking-tight leading-[1.1] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
               {t('home.heroTitle')}
             </h1>
-            <p className="font-display text-lg sm:text-xl text-[#F3E5AB] font-medium">
+            <p className="font-display text-base sm:text-xl text-[#F3E5AB] font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.55)]">
               {t('home.heroTagline')}
             </p>
-            <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-md">
+            <p className="text-sm sm:text-base text-white/95 leading-relaxed max-w-md drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]">
               {t('home.heroSubtitle')}
             </p>
 
-            <div className="flex flex-wrap items-center gap-3.5 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
               <a
                 href="#destinations"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#D4A037] hover:bg-[#C39028] text-[#0F213E] text-sm font-semibold transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#D4A037] hover:bg-[#C39028] text-[#0F213E] text-sm font-semibold transition-colors whitespace-nowrap"
               >
                 <span>{t('home.ctaMall')}</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <Link
                 to="/events"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-white/40 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-white/50 bg-black/25 hover:bg-black/40 backdrop-blur-sm text-white text-sm font-semibold transition-colors whitespace-nowrap"
               >
                 <PlayCircle className="w-4 h-4" />
                 <span>{t('home.ctaMarket')}</span>
@@ -158,78 +162,40 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 2. Floating Brand Switcher + 4 Key Pillars */}
-      <section className="relative z-20 -mt-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-center">
-          <div
-            role="tablist"
-            aria-label={isTh ? 'สลับจุดหมายปลายทาง' : 'Switch destination highlight'}
-            className="bg-white rounded-2xl border border-stone-200 shadow-lg p-1.5 inline-flex items-center gap-1.5"
-          >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeBrand === 'mall'}
-              onClick={() => setActiveBrand('mall')}
-              className={`inline-flex items-center gap-2.5 px-5 sm:px-7 py-3 rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                activeBrand === 'mall'
-                  ? 'bg-[#0F213E] text-white'
-                  : 'text-stone-700 hover:bg-stone-100'
-              }`}
-            >
-              <Building2 className="w-4 h-4 text-[#D4A037]" />
-              <span>{t('common.mall')}</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeBrand === 'market'}
-              onClick={() => setActiveBrand('market')}
-              className={`inline-flex items-center gap-2.5 px-5 sm:px-7 py-3 rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                activeBrand === 'market'
-                  ? 'bg-[#B45309] text-white'
-                  : 'text-stone-700 hover:bg-stone-100'
-              }`}
-            >
-              <StoreIcon className="w-4 h-4" />
-              <span>{t('common.market')}</span>
-            </button>
-          </div>
-        </div>
-
-        {/* 4 Key Pillars Strip */}
-        <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
-          <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-white border border-stone-200 flex items-center justify-center text-[#0F213E] shrink-0">
-              <ShoppingBag className="w-5 h-5" />
+      {/* 2. 4 Key Pillars Strip */}
+      <section className="pt-8 sm:pt-10 pb-2 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 max-w-5xl mx-auto">
+          <div className="flex items-center justify-start sm:justify-center gap-3 bg-white sm:bg-transparent p-3 sm:p-0 rounded-xl sm:rounded-none border border-stone-200/80 sm:border-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FAF9F6] sm:bg-white border border-stone-200 flex items-center justify-center text-[#0F213E] shrink-0">
+              <ShoppingBag className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
-            <span className="text-sm font-medium text-stone-800">{t('home.pillarShopping')}</span>
+            <span className="text-xs sm:text-sm font-medium text-stone-800">{t('home.pillarShopping')}</span>
           </div>
-          <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-white border border-stone-200 flex items-center justify-center text-[#B45309] shrink-0">
-              <UtensilsCrossed className="w-5 h-5" />
+          <div className="flex items-center justify-start sm:justify-center gap-3 bg-white sm:bg-transparent p-3 sm:p-0 rounded-xl sm:rounded-none border border-stone-200/80 sm:border-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FAF9F6] sm:bg-white border border-stone-200 flex items-center justify-center text-[#B45309] shrink-0">
+              <UtensilsCrossed className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
-            <span className="text-sm font-medium text-stone-800">{t('home.pillarDining')}</span>
+            <span className="text-xs sm:text-sm font-medium text-stone-800">{t('home.pillarDining')}</span>
           </div>
-          <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-white border border-stone-200 flex items-center justify-center text-[#D4A037] shrink-0">
-              <Calendar className="w-5 h-5" />
+          <div className="flex items-center justify-start sm:justify-center gap-3 bg-white sm:bg-transparent p-3 sm:p-0 rounded-xl sm:rounded-none border border-stone-200/80 sm:border-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FAF9F6] sm:bg-white border border-stone-200 flex items-center justify-center text-[#D4A037] shrink-0">
+              <Calendar className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
-            <span className="text-sm font-medium text-stone-800">{t('home.pillarEvents')}</span>
+            <span className="text-xs sm:text-sm font-medium text-stone-800">{t('home.pillarEvents')}</span>
           </div>
-          <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-white border border-stone-200 flex items-center justify-center text-[#0F766E] shrink-0">
-              <Car className="w-5 h-5" />
+          <div className="flex items-center justify-start sm:justify-center gap-3 bg-white sm:bg-transparent p-3 sm:p-0 rounded-xl sm:rounded-none border border-stone-200/80 sm:border-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FAF9F6] sm:bg-white border border-stone-200 flex items-center justify-center text-[#0F766E] shrink-0">
+              <Car className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
-            <span className="text-sm font-medium text-stone-800">{t('home.pillarCommunity')}</span>
+            <span className="text-xs sm:text-sm font-medium text-stone-800">{t('home.pillarCommunity')}</span>
           </div>
         </div>
       </section>
 
       {/* 3. Discover Our Destinations */}
-      <section id="destinations" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
-          <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#0F213E] tracking-tight">
+      <section id="destinations" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 space-y-2">
+          <h2 className="font-display text-2xl sm:text-4xl font-semibold text-[#0F213E] tracking-tight">
             {t('home.destTitle')}
           </h2>
           <p className="text-sm sm:text-base text-stone-600">
@@ -237,21 +203,21 @@ export function HomePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-7">
           {/* Ruamchok Mall Card */}
           <Link
             to="/mall"
-            className={`group relative rounded-2xl overflow-hidden border transition-all min-h-[300px] sm:min-h-[330px] flex flex-col justify-end ${
+            className={`group relative rounded-2xl overflow-hidden border transition-all min-h-[250px] sm:min-h-[330px] flex flex-col justify-end ${
               activeBrand === 'mall' ? 'border-[#D4A037] ring-2 ring-[#D4A037]/25' : 'border-stone-200'
             }`}
           >
             <SafeImage
               src="/img/mall-atrium-interior.jpg"
               alt={t('home.mallCardTitle')}
-              className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              className="absolute inset-0 w-full h-full object-cover saturate-[1.35] brightness-[1.06] group-hover:scale-[1.03] transition-transform duration-500"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-t from-[#091529]/92 via-[#0F213E]/45 to-transparent"
+              className="absolute inset-0 bg-gradient-to-t from-black/68 via-black/15 to-transparent"
               aria-hidden="true"
             />
             <div className="relative p-6 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
@@ -272,17 +238,17 @@ export function HomePage() {
           {/* Ruamchok Market Card */}
           <Link
             to="/market"
-            className={`group relative rounded-2xl overflow-hidden border transition-all min-h-[300px] sm:min-h-[330px] flex flex-col justify-end ${
+            className={`group relative rounded-2xl overflow-hidden border transition-all min-h-[250px] sm:min-h-[330px] flex flex-col justify-end ${
               activeBrand === 'market' ? 'border-[#B45309] ring-2 ring-[#B45309]/25' : 'border-stone-200'
             }`}
           >
             <SafeImage
               src="/img/market-evening-food.jpg"
               alt={t('home.marketCardTitle')}
-              className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              className="absolute inset-0 w-full h-full object-cover saturate-[1.35] brightness-[1.06] group-hover:scale-[1.03] transition-transform duration-500"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-t from-[#1F110B]/92 via-[#2A1810]/45 to-transparent"
+              className="absolute inset-0 bg-gradient-to-t from-black/68 via-black/15 to-transparent"
               aria-hidden="true"
             />
             <div className="relative p-6 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
@@ -307,7 +273,7 @@ export function HomePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
           {/* Left 8 cols: Upcoming Events */}
           <div className="lg:col-span-8 flex flex-col justify-between space-y-5">
-            <div className="flex items-end justify-between gap-4">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4">
               <div>
                 <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#0F213E]">
                   {t('events.sectionTitle')}
@@ -318,7 +284,7 @@ export function HomePage() {
               </div>
               <Link
                 to="/events"
-                className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#0F213E] hover:text-[#B45309] whitespace-nowrap"
+                className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#0F213E] hover:text-[#B45309] whitespace-nowrap w-fit"
               >
                 <span>{t('events.viewAll')}</span>
                 <ArrowRight className="w-4 h-4" />
@@ -356,14 +322,14 @@ export function HomePage() {
           </div>
 
           {/* Right 4 cols: Stay Updated Newsletter Card */}
-          <div className="lg:col-span-4 relative rounded-2xl overflow-hidden bg-[#0F213E] text-white border border-stone-200 flex flex-col justify-end min-h-[300px]">
+          <div className="lg:col-span-4 relative rounded-2xl overflow-hidden bg-stone-900 text-white border border-stone-200 flex flex-col justify-end min-h-[280px] sm:min-h-[300px]">
             <SafeImage
               src="/img/contact-doi-suthep-temple.jpg"
               alt="Chiang Mai Doi Suthep Golden Hour"
-              className="absolute inset-0 w-full h-full object-cover"
+              className="absolute inset-0 w-full h-full object-cover saturate-[1.35] brightness-[1.07]"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-r from-[#09162C]/96 via-[#0F213E]/85 to-[#0F213E]/45"
+              className="absolute inset-0 bg-gradient-to-t from-black/72 via-black/22 to-transparent"
               aria-hidden="true"
             />
             <div className="relative p-6 sm:p-7 space-y-4">

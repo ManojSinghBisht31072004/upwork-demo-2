@@ -66,45 +66,45 @@ export function MarketPage() {
   return (
     <div>
       {/* Market Hero */}
-      <section className="relative bg-[#2A1810] text-white overflow-hidden">
+      <section className="relative bg-stone-900 text-white overflow-hidden">
         <div className="absolute inset-0">
           <SafeImage
             src="/img/market-evening-food.jpg"
             alt={pickText(brand.name, language)}
             loading="eager"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover saturate-[1.3] brightness-[1.06]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1F110B]/95 via-[#2A1810]/78 to-[#2A1810]/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/62 via-black/28 to-transparent" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
-          <div className="max-w-2xl space-y-5">
-            <div className="inline-flex items-center gap-3">
-              <img src="/img/logo-market.svg" alt="Ruamchok Market" className="h-10 bg-white px-3 py-1 rounded-lg" />
-              <span className="text-xs font-semibold text-[#FDE68A]">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-24">
+          <div className="max-w-2xl space-y-4 sm:space-y-5">
+            <div className="flex flex-wrap items-center gap-3">
+              <img src="/img/logo-market.svg" alt="Ruamchok Market" className="h-9 sm:h-10 bg-white px-3 py-1 rounded-lg" />
+              <span className="text-xs font-semibold text-[#FDE68A] drop-shadow-xs">
                 {pickText(brand.hours, language)}
               </span>
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight">
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight drop-shadow-sm">
               {pickText(brand.name, language)}
             </h1>
-            <p className="text-lg text-[#FDE68A] font-medium">
+            <p className="text-base sm:text-lg text-[#FDE68A] font-medium drop-shadow-xs">
               {pickText(brand.tagline, language)}
             </p>
-            <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-base text-white/95 leading-relaxed max-w-xl drop-shadow-xs">
               {pickText(brand.summary, language)}
             </p>
-            <div className="pt-2 flex flex-wrap gap-3">
+            <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap gap-3">
               <Link
                 to="/stores?brand=market"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#D97706] hover:bg-[#B45309] text-white text-sm font-semibold transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#D97706] hover:bg-[#B45309] text-white text-sm font-semibold transition-colors"
               >
                 <span>{isTh ? 'ดูร้านค้าในตลาดรวมโชค' : 'Explore Market Vendors'}</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 to="/mall"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-white/35 bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-white/50 bg-black/25 hover:bg-black/40 backdrop-blur-sm text-white text-sm font-semibold transition-colors"
               >
                 <span>{isTh ? 'สลับไปรวมโชคมอลล์' : 'Switch to Ruamchok Mall'}</span>
               </Link>
