@@ -1,0 +1,27 @@
+export const SITE_CONFIG = {
+  siteName: import.meta.env.VITE_SITE_NAME || 'Ruamchok Mall & Ruamchok Market',
+  defaultLang: (import.meta.env.VITE_DEFAULT_LANG === 'th' ? 'th' : 'en') as 'en' | 'th',
+  cmsMode: import.meta.env.VITE_CMS_MODE || 'demo',
+  colors: {
+    canvas: '#FAF9F6',
+    surface: '#FFFFFF',
+    mallNavy: '#0F213E',
+    mallGold: '#D4A037',
+    marketTerracotta: '#B45309',
+    marketTeal: '#0F766E',
+  },
+  contactPlaceholders: {
+    mallPhone: '[Placeholder] +66 (0) 53-000-100',
+    marketPhone: '[Placeholder] +66 (0) 53-000-200',
+    leasingPhone: '[Placeholder] +66 (0) 53-000-300',
+    mallEmail: '[Placeholder] concierge@ruamchok-demo.example',
+    marketEmail: '[Placeholder] market@ruamchok-demo.example',
+    leasingEmail: '[Placeholder] leasing@ruamchok-demo.example',
+    addressEn: '[Placeholder] Ruamchok Intersection, Outer Ring Road (Hwy 121), Fa Ham, Chiang Mai 50000, Thailand',
+    addressTh: '[ตัวอย่าง] สี่แยกรวมโชค ถนนวงแหวนรอบกลาง (ทล. 121) ต.ฟ้าฮ่าม อ.เมืองเชียงใหม่ 50000',
+    mallHoursEn: 'Daily · 10:00 AM – 9:30 PM',
+    mallHoursTh: 'เปิดทุกวัน · 10:00 – 21:30 น.',
+    marketHoursEn: 'Daily · 6:00 AM – 10:00 PM (Night Zone from 4:00 PM)',
+    marketHoursTh: 'เปิดทุกวัน · 06:00 – 22:00 น. (โซนกลางคืนเริ่ม 16:00 น.)',
+  },
+};

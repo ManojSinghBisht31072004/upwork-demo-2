@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#F4F1EA"/>
+  <g stroke="#E5E0D5" stroke-width="1">
+    <line x1="0" y1="90" x2="960" y2="90"/>
+    <line x1="0" y1="180" x2="960" y2="180"/>
+    <line x1="0" y1="270" x2="960" y2="270"/>
+    <line x1="0" y1="360" x2="960" y2="360"/>
+    <line x1="0" y1="450" x2="960" y2="450"/>
+    <line x1="160" y1="0" x2="160" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="540"/>
+    <line x1="480" y1="0" x2="480" y2="540"/>
+    <line x1="640" y1="0" x2="640" y2="540"/>
+    <line x1="800" y1="0" x2="800" y2="540"/>
+  </g>
+  <path d="M0 300H960" stroke="#D6CFC2" stroke-width="22"/>
+  <path d="M460 0V540" stroke="#D6CFC2" stroke-width="20"/>
+  <path d="M120 540C250 380 520 180 860 40" stroke="#E2DDD3" stroke-width="12"/>
+  <rect x="495" y="175" width="185" height="98" rx="14" fill="#0F213E"/>
+  <text x="587" y="218" text-anchor="middle" fill="#D4A037" font-family="Georgia, serif" font-size="16" font-weight="700">RUAMCHOK</text>
+  <text x="587" y="242" text-anchor="middle" fill="#FAF9F6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">MALL</text>
+  <rect x="275" y="175" width="160" height="98" rx="14" fill="#B45309"/>
+  <text x="355" y="218" text-anchor="middle" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">RUAMCHOK</text>
+  <text x="355" y="242" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">MARKET</text>
+  <circle cx="460" cy="300" r="24" fill="#FFFFFF" stroke="#0F213E" stroke-width="5"/>
+  <text x="460" y="346" text-anchor="middle" fill="#374151" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Ruamchok Intersection · Outer Ring Rd (Hwy 121)</text>
+  <text x="155" y="292" fill="#6B7280" font-family="system-ui, sans-serif" font-size="11" font-weight="600">To Nimman / Old City (15 min)</text>
+  <text x="720" y="292" fill="#6B7280" font-family="system-ui, sans-serif" font-size="11" font-weight="600">To Mae Rim / San Sai</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+  <g transform="translate(4, 6)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#0F213E"/>
+    <path d="M22 9C18 15.5 14 19.5 14 25.5C14 30.2 17.5 34 22 34C26.5 34 30 30.2 30 25.5C30 19.5 26 15.5 22 9Z" stroke="#D4A037" stroke-width="2"/>
+    <path d="M11 26C8.5 22.5 9 16.5 13.5 14.5C15 19 16.5 22.5 19.5 26" stroke="#D4A037" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M33 26C35.5 22.5 35 16.5 30.5 14.5C29 19 27.5 22.5 24.5 26" stroke="#D4A037" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M15 37H29" stroke="#D4A037" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="58" y="27" fill="#0F213E" font-family="Georgia, serif" font-size="17" font-weight="700" letter-spacing="0.06em">RUAMCHOK</text>
+  <text x="58" y="42" fill="#9A721E" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.24em">MALL</text>
+</svg>
