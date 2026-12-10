@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-navy-950: #141C30;
+  --color-navy-900: #1D2742;
+  --color-navy-850: #222D4C;
+  --color-navy-800: #2A365A;
+  --color-navy-700: #36446E;
+  --color-indigo-cta: #4B5CC4;
+  --color-indigo-cta-hover: #3D4DB0;
+  --color-sage-700: #4C6753;
+  --color-sage-600: #556F5B;
+  --color-sage-500: #6B8872;
+  --color-sage-300: #A8C2AE;
+  --color-sage-200: #C8DACB;
+  --color-sage-50: #EEF3EF;
+  --color-canvas: #F4F5F7;
+  --color-line: #E3E6EC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #141C30;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle horizontal scrollbar for leadership and service carousels */
+.popli-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #9AA8C7 transparent;
+}
+.popli-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+.popli-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+}
+.popli-scroll::-webkit-scrollbar-thumb {
+  background: rgba(168, 194, 174, 0.45);
+  border-radius: 999px;
+}
