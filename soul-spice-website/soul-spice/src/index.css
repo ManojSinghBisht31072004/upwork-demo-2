@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #073B2A;
+  --color-brand-green-dark: #042419;
+  --color-brand-green-deep: #052E20;
+  --color-brand-gold: #FFC928;
+  --color-brand-gold-hover: #FFB800;
+  --color-brand-cream: #FFF2D8;
+  --color-brand-cream-soft: #FDF7EA;
+  --color-brand-terracotta: #C85A32;
+  --color-brand-terracotta-deep: #A34321;
+
+  --font-display: "Kaushan Script", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #073B2A;
+    color: #FFF2D8;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* Editorial brush underline & subtle organic texture utilities */
+.cream-linen-surface {
+  background-color: #FFF2D8;
+  background-image:
+    radial-gradient(rgba(7, 59, 42, 0.04) 1px, transparent 0),
+    radial-gradient(rgba(200, 90, 50, 0.03) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.tropical-dark-surface {
+  background-color: #073B2A;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 201, 40, 0.06), transparent 52%),
+    radial-gradient(circle at 80% 80%, rgba(16, 108, 76, 0.25), transparent 55%);
+}
+
+.font-display {
+  font-family: "Kaushan Script", cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

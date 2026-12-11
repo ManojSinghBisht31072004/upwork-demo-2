@@ -1,0 +1,160 @@
+import type { MenuCategory, MenuItem } from '@/types';
+
+export const MENU_CATEGORIES: MenuCategory[] = [
+  'Caribbean Classics',
+  'Southern Comfort',
+  'Seafood',
+  'Sides',
+  'Drinks',
+];
+
+export const MENU_ITEMS: MenuItem[] = [
+  {
+    id: 'jerk-chicken-rice-peas',
+    name: 'Smoky Jerk Chicken & Rice and Peas',
+    category: 'Caribbean Classics',
+    description:
+      '24-hour pimento wood & scotch bonnet marinated chicken charred over live flame, served with coconut kidney-bean rice and peas, caramelized sweet plantains, and crisp herb slaw.',
+    priceUsd: 18.5,
+    image: '/images/jerk-chicken-rice-peas.png',
+    imageAlt: 'Charred jerk chicken drumsticks served with coconut rice and peas, lime, thyme, and scotch bonnet pepper',
+    dietary: ['Dairy-Free', 'Chef Signature'],
+    spiceLevel: 'Medium',
+    featured: true,
+  },
+  {
+    id: 'caribbean-curry-goat',
+    name: 'Slow-Braised Caribbean Curry Goat',
+    category: 'Caribbean Classics',
+    description:
+      'Bone-in goat shoulder simmered low for four hours with toasted curry leaves, allspice, garlic, fresh thyme, and Yukon gold potatoes over steamed jasmine rice.',
+    priceUsd: 21.0,
+    image: '/images/caribbean-curry-goat.jpg',
+    imageAlt: 'Slow-braised Caribbean curry goat with potatoes, thyme, and steamed rice',
+    dietary: ['Gluten-Free', 'Dairy-Free'],
+    spiceLevel: 'Medium',
+    featured: true,
+  },
+  {
+    id: 'jerk-pork-platter',
+    name: 'Pimento-Smoked Jerk Pork Board',
+    category: 'Caribbean Classics',
+    description:
+      'Thick-sliced shoulder slow-smoked over allspice berries and bay leaves, glazed with roasted mango-habanero reduction and served with warm festival dumplings.',
+    priceUsd: 19.75,
+    image: '/images/hero-jerk-sunset.png',
+    imageAlt: 'Smoked jerk chicken and sliced jerk pork on a rustic wooden board with scotch bonnet peppers',
+    dietary: ['Dairy-Free'],
+    spiceLevel: 'Fiery',
+  },
+  {
+    id: 'jamaican-beef-patties',
+    name: 'Golden Flaky Jamaican Patties (Duo)',
+    category: 'Caribbean Classics',
+    description:
+      'Hand-crimped turmeric pastry pockets stuffed with slow-simmered spiced beef or roasted callaloo & lentil, paired with pineapple-scotch bonnet dipping sauce.',
+    priceUsd: 11.5,
+    image: '/images/jamaican-patties.jpg',
+    imageAlt: 'Two golden flaky turmeric-crust Jamaican patties with fresh lime and pepper',
+    dietary: ['Vegan Option'],
+    spiceLevel: 'Mild',
+  },
+  {
+    id: 'southern-fried-chicken',
+    name: 'Buttermilk Southern Fried Chicken',
+    category: 'Southern Comfort',
+    description:
+      'Brined 18 hours in spiced buttermilk and double-dredged for a shatteringly crisp golden crust, finished with hot wildflower honey drizzle and house pickles.',
+    priceUsd: 17.5,
+    image: '/images/southern-comfort-feast.png',
+    imageAlt: 'Crispy golden buttermilk Southern fried chicken with skillet mac and cheese, greens, and cornbread',
+    dietary: ['Soul Classic'],
+    spiceLevel: 'Mild',
+    featured: true,
+  },
+  {
+    id: 'skillet-mac-and-cheese',
+    name: 'Cast-Iron Baked Five-Cheese Mac',
+    category: 'Southern Comfort',
+    description:
+      'Aged sharp cheddar, smoked gouda, gruyère, and Monterey Jack folded into tender cavatappi, baked in cast iron until bubbling with a toasted breadcrumb crust.',
+    priceUsd: 14.0,
+    image: '/images/cast-iron-mac-cheese.jpg',
+    imageAlt: 'Cast-iron skillet baked five-cheese mac and cheese with golden browned crust',
+    dietary: ['Vegetarian'],
+    spiceLevel: 'Mild',
+    featured: true,
+  },
+  {
+    id: 'coconut-garlic-shrimp',
+    name: 'Charred Caribbean Coconut Shrimp',
+    category: 'Seafood',
+    description:
+      'Wild-caught jumbo shrimp seared in garlic-ginger butter and creamy coconut-lime glaze, served over saffron herb rice with charred pineapple & sweet pepper salsa.',
+    priceUsd: 21.5,
+    image: '/images/caribbean-shrimp.jpg',
+    imageAlt: 'Charred Caribbean coconut garlic shrimp bowl with herb rice and mango salsa',
+    dietary: ['Gluten-Free', 'Pescatarian'],
+    spiceLevel: 'Medium',
+    featured: true,
+  },
+  {
+    id: 'blackened-snapper-grits',
+    name: 'Creole Blackened Shrimp & Grits',
+    category: 'Seafood',
+    description:
+      'Pan-seared blackened Gulf shrimp & Creole pepper glaze over stone-ground heirloom white cheddar grits, topped with smoky tomato-okra butter and crispy shallots.',
+    priceUsd: 23.0,
+    image: '/images/caribbean-shrimp.jpg',
+    imageAlt: 'Charred Caribbean shrimp plated with seasoned herb rice and fresh lime',
+    dietary: ['Pescatarian', 'Gluten-Free'],
+    spiceLevel: 'Medium',
+  },
+  {
+    id: 'sweet-plantains-greens',
+    name: 'Smoked Collards & Sweet Cornbread',
+    category: 'Sides',
+    description:
+      'Slow-braised collard greens simmered with charred onions and apple cider vinegar, paired with warm honey-butter skillet cornbread and candied yams.',
+    priceUsd: 9.5,
+    image: '/images/southern-comfort-feast.png',
+    imageAlt: 'Braised Southern collard greens, honey cornbread, and candied yams',
+    dietary: ['Vegetarian Option'],
+    spiceLevel: 'Mild',
+  },
+  {
+    id: 'coco-rice-and-peas',
+    name: 'Coconut Rice & Peas with Plantains',
+    category: 'Sides',
+    description:
+      'Fragrant long-grain rice steamed in fresh coconut milk, thyme, and scallions with red kidney beans, served alongside golden caramelized ripe plantains.',
+    priceUsd: 8.5,
+    image: '/images/jerk-chicken-rice-peas.png',
+    imageAlt: 'Steamed coconut rice and peas with herbs and lime',
+    dietary: ['Vegan', 'Gluten-Free'],
+    spiceLevel: 'Mild',
+  },
+  {
+    id: 'island-passion-mango',
+    name: 'Passionfruit & Mango Island Cooler',
+    category: 'Drinks',
+    description:
+      'Fresh-pressed ripe Alfonso mango and tart passionfruit pulp shaken with crushed cane sugar, key lime juice, and sparkling spring water over crushed ice.',
+    priceUsd: 6.5,
+    image: '/images/tropical-drinks.png',
+    imageAlt: 'Chilled tropical mango, guava, limeade, and passionfruit coolers with fresh fruit',
+    dietary: ['Vegan', 'Zero-Proof'],
+    featured: true,
+  },
+  {
+    id: 'sorrel-ginger-sweet-tea',
+    name: 'Spiced Sorrel & Southern Sweet Tea',
+    category: 'Drinks',
+    description:
+      'Sun-steeped black tea blended with Jamaican hibiscus sorrel petals, fiery fresh ginger root, whole cloves, and a bright squeeze of bruised lime.',
+    priceUsd: 6.0,
+    image: '/images/tropical-drinks.png',
+    imageAlt: 'Four tropical iced coolers garnished with fresh lime, mango, peach, and passionfruit',
+    dietary: ['Vegan', 'House Brewed'],
+  },
+];
