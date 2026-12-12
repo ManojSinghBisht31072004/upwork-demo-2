@@ -1,0 +1,6 @@
+{
+  "name": "TradeMind AI",
+  "description": "AI-driven share trading education platform featuring interactive courses, an educational AI assistant, market insights, and a risk-free trading simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
