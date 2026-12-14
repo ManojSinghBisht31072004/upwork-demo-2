@@ -1,0 +1,8 @@
+{
+  "name": "Sayan Chaga — Luxury Siberian Botanical Wellness",
+  "description": "Wild-harvested Siberian chaga extracts, botanical teas, raw chunks, and editorial origin storytelling from the Sayan Mountains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
