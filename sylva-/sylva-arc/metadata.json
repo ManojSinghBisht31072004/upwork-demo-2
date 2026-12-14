@@ -1,0 +1,6 @@
+{
+  "name": "Sylva Arc — Traditional Woodland Archery Club",
+  "description": "Bilingual Ukrainian and English website for a traditional woodland archery club inspired by Celtic heritage and ancient forest craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
