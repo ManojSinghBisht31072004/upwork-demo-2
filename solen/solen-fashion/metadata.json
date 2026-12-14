@@ -1,0 +1,6 @@
+{
+  "name": "SOLEN",
+  "description": "Southern California empowerment and mental wellness apparel brand prototype with e-commerce storefront, pre-launch campaign, brand guidelines, and social studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
